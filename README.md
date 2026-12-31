@@ -38,7 +38,7 @@
 
 | ☸️ Current Focus | ⚡ Favorite Tool | ❤️ Loves |
 |:---------------:|:---------------:|:--------:|
-| DevOps Engineering | Terraform | Open Source |
+| DevOps Engineering | Kubernetes | Open Source |
 
 </div>
 
